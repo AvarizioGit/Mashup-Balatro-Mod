@@ -1,5 +1,5 @@
 SMODS.Joker {
-    key = "127_alex_schor",
+    key = "146_dj_moravec",
     rarity = 4,
     cost = 20,
 }

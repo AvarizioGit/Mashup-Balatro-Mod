@@ -3,12 +3,11 @@ Mashup = {}
 assert(SMODS.load_file("libs/libs.lua"))()
 assert(SMODS.load_file("libs/unlocks.lua"))()
 
--- Jokers without an effect stay unloaded: remove their entry here once they have one.
+-- Jokers will not load until they have an effect
 local skip_files = {
     ['1_big_stretch.lua'] = true,
     ['2_molecular_joker.lua'] = true,
     ['3_card_castle.lua'] = true,
-    ['4_scarlet_forest.lua'] = true,
     ['5_stretch_beyond_comprehension.lua'] = true,
     ['6_pillbox.lua'] = true,
     ['7_ive_been_thinking.lua'] = true,
@@ -129,11 +128,11 @@ local skip_files = {
     ['122_recycultist.lua'] = true,
     ['123_reassurance_bucket.lua'] = true,
     ['124_crackhead.lua'] = true,
-    ['125_yuno_miles.lua'] = true,
-    ['126_digbar.lua'] = true,
-    ['127_alex_schor.lua'] = true,
-    ['128_yung_spinach.lua'] = true,
-    ['129_dj_moravec.lua'] = true,
+    ['150_yuno_miles.lua'] = true,
+    ['149_digbar.lua'] = true,
+    ['148_alex_schor.lua'] = true,
+    ['147_yung_spinach.lua'] = true,
+    ['146_dj_moravec.lua'] = true,
 }
 
 Mashup.load_folder("content/jokers", skip_files)
