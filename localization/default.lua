@@ -15,7 +15,11 @@ return {
             },
             j_mshp_4_scarlet_forest = {
                 name = "Scarlet Forest",
-                text = { "" },
+                text = {
+                    "First {C:attention}#1#{} scored cards become",
+                    "{C:attention}Mult Cards{} if played hand",
+                    "contains at least {C:attention}#2#{} unique suits",
+                },
             },
             j_mshp_5_stretch_beyond_comprehension = {
                 name = "Stretch Beyond Comprehension",
@@ -497,23 +501,23 @@ return {
                 name = "Crackhead",
                 text = { "" },
             },
-            j_mshp_125_yuno_miles = {
+            j_mshp_150_yuno_miles = {
                 name = "Yuno Miles",
                 text = { "" },
             },
-            j_mshp_126_digbar = {
+            j_mshp_149_digbar = {
                 name = "DigBar",
                 text = { "" },
             },
-            j_mshp_127_alex_schor = {
+            j_mshp_148_alex_schor = {
                 name = "Alex Schor",
                 text = { "" },
             },
-            j_mshp_128_yung_spinach = {
+            j_mshp_147_yung_spinach = {
                 name = "Yung Spinach",
                 text = { "" },
             },
-            j_mshp_129_dj_moravec = {
+            j_mshp_146_dj_moravec = {
                 name = "DJ Moravec",
                 text = { "" },
             },
