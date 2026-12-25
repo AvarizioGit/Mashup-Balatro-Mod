@@ -1,6 +1,14 @@
 return {
     descriptions = {
         Joker = {
+            j_mshp_1_big_stretch = {
+                name = "Big Stretch", -- How do I call this one in spanish :S ?
+                text = {
+                    "Al inicar la ronda, {C:attention}crea{}",
+                    "una {C:attention}copas{} de una",
+                    "carta al azar",
+                },
+            },
             j_mshp_4_scarlet_forest = {
                 name = "Bosque Escarlata",
                 text = {
@@ -13,6 +21,7 @@ return {
     },
     misc = {
         dictionary = {
+            k_mshp_big_stretch_message = "PLACEHOLDER",
             k_mshp_scarlet_forest_message = "PLACEHOLDER",
         },
     },

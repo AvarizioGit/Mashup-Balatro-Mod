@@ -5,7 +5,6 @@ assert(SMODS.load_file("libs/unlocks.lua"))()
 
 -- Jokers will not load until they have an effect
 local skip_files = {
-    ['1_big_stretch.lua'] = true,
     ['2_molecular_joker.lua'] = true,
     ['3_card_castle.lua'] = true,
     ['5_stretch_beyond_comprehension.lua'] = true,

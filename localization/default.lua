@@ -3,7 +3,11 @@ return {
         Joker = {
             j_mshp_1_big_stretch = {
                 name = "Big Stretch",
-                text = { "" },
+                text = {
+                    "When first hand is {C:attention}drawn{},",
+                    "creates a {C:attention}copy{} of a",
+                    "random card held in hand",
+                },
             },
             j_mshp_2_molecular_joker = {
                 name = "Molecular Joker",
@@ -525,6 +529,7 @@ return {
     },
     misc = {
         dictionary = {
+            k_mshp_big_stretch_message = "PLACEHOLDER",
             k_mshp_scarlet_forest_message = "PLACEHOLDER",
         },
     },
