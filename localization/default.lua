@@ -523,4 +523,9 @@ return {
             },
         },
     },
+    misc = {
+        dictionary = {
+            k_mshp_scarlet_forest_message = "PLACEHOLDER",
+        },
+    },
 }

@@ -7,7 +7,7 @@
     "prefix": "mshp",
     "main_file": "Mashup.lua",
     "priority": 0,
-    "version": "Alpha 0.0.1",
+    "version": "0.0.1",
     "badge_colour": "666666",
     "dependencies": [
         "Steamodded (>=26.1002.*)"
