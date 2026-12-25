@@ -1,0 +1,15 @@
+{
+    "id": "Mashup",
+    "name": "Mashup",
+    "display_name": "Mashup",
+    "author": ["D.J, Avarizio, Marffe"],
+    "description": "Coolest mod ever",
+    "prefix": "mshp",
+    "main_file": "Mashup.lua",
+    "priority": 0,
+    "version": "Alpha 0.0.1",
+    "badge_colour": "666666",
+    "dependencies": [
+        "Steamodded (>=26.1002.*)", "potatoes"
+    ]
+}
