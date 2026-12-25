@@ -10,7 +10,6 @@ local skip_files = {
     ['5_stretch_beyond_comprehension.lua'] = true,
     ['6_pillbox.lua'] = true,
     ['7_ive_been_thinking.lua'] = true,
-    ['8_nice_cut.lua'] = true,
     ['9_student_copy.lua'] = true,
     ['10_prodbycircus.lua'] = true,
     ['11_circus_freak.lua'] = true,

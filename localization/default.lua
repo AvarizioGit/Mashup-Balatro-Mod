@@ -39,7 +39,11 @@ return {
             },
             j_mshp_8_nice_cut = {
                 name = "Nice Cut",
-                text = { "" },
+                text = {
+                    "Played cards without an",
+                    "{C:attention}Enhancement{} or {C:dark_edition}edition{}",
+                    "give {C:mult}+#1#{} Mult when scored",
+                },
             },
             j_mshp_9_student_copy = {
                 name = "Student Copy",

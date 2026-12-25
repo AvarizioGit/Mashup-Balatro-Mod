@@ -17,6 +17,14 @@ return {
                     "jugada tiene al menos {C:attention}#2#{} palos únicos",
                 },
             },
+            j_mshp_8_nice_cut = {
+                name = "Lindo corte",
+                text = {
+                    "Las cartas anotadas sin {C:attention}Mejora{}",
+                    "ni {C:dark_edition}Edición{}",
+                    "otorgan {C:mult}+#1#{} Multi",
+                },
+            },
         },
     },
     misc = {
